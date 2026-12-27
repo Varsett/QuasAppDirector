@@ -382,24 +382,7 @@ The choice is saved between launches. "All" opens `/sdcard`, while a selected us
 
 The result can be added to the installation queue immediately. A renamed application is installed as a separate app.
 
-While the **Modifier** switch in Settings → Tools is off (default), the rename window shows no patcher checkboxes or explanations, and renaming uses apktool, zipalign and apksigner.
-
-With **Modifier** enabled, the window shows the full built-in APK patcher checkbox set without apktool or zipalign:
-
-- **Patch Oculus Platform (ovr_Message_IsError)** — patches Oculus Platform checks in native libraries.
-- **Feral/Oculus license patch (libTropico4)** — bypasses the Feral/Oculus licence check.
-- **ShizBypass module (libscript.so)** — adds the Oculus/Horizon bypass to the Frida script.
-- **Disable Application.Quit (no-op)** — neutralises `Application.Quit` in Unity IL2CPP.
-- **SBC/Vulkan meta-data (auto)** — adds the SBC layer meta-data for system-listed packages.
-- **Update package in resources.arsc** and **Replace references in text files** — resource table and text reference patching.
-- **Disable Frida/NIF mod loader** — neutralises `System.loadLibrary("frda")` in DEX and removes loader libraries; enabled automatically for an encrypted NIF config.
-- **Disable System.exit / Process.killProcess** — replaces app exit calls with NOP.
-- **Patch OBB references** and **Scan the entire OBB** — OBB path replacement and full OBB scanning.
-- **Keep the original package name (no rename)** — patch without changing the package; **Rename package only (no patches)** — disables patches while keeping `resources.arsc`, text references and debuggable.
-- **Make APK debuggable (android:debuggable=true)** — sets the debug flag.
-- **Transfer OBB and Android/data to headset** — copies old package data to the new package folders on the selected device.
-
-With the checkbox the patcher also clears or sets `debuggable`, raises old `minSdkVersion`/`targetSdkVersion` to 23, patches DEX (BuildConfig, exit, DBT, old VrApi loader, constant returns) and ELF libraries, adds ShizBypass and applies primitive recipes; the result is signed with the debug key. JS hooks, manual patches and extra manifest meta-data are not exposed in QAD UI.
+Renaming uses apktool, zipalign and apksigner: the APK is unpacked, AndroidManifest.xml is edited, then the APK is rebuilt, aligned and signed with the debug key.
 
 ---
 
@@ -449,7 +432,6 @@ RU and EN buttons. The language is saved and applied without restarting.
 - **Rename APK...** — open APK rename.
 - **install.txt script...** — add a script.
 - **Wi-Fi device filter...** — configure models and custom filters.
-- **Modifier** — enables the built-in APK patcher in the rename window (off by default).
 
 ##### Explorer
 

@@ -27,7 +27,7 @@ The distribution contains no personal settings, credentials, Telegram sessions, 
 - **Telegram downloader** — scan channels, search and filter files, group multi-volume archives, favourites across channels, resumable parallel downloads, and a game card with cover, description and trailer. API keys are not embedded: enter your own `api_id`/`api_hash` from `my.telegram.org`; keys are stored locally with Windows DPAPI and never written to `telegram.json`.
 - **Media and screenshots** — built-in image viewer with zoom and navigation, screenshot hotkey, configurable screenshot/video folders.
 - **Streaming and device tools** — scrcpy streaming profiles, multi-streaming, video recording, battery monitoring, camera/controller diagnostics, Meta server checks, firmware catalog and flashing tools.
-- **APK rename** — rename package and app label with apktool/zipalign/apksigner. An optional hidden **Modifier** switch in Settings → Tools enables the built-in Shiz Manager-style APK patcher with advanced patch options.
+- **APK rename** — rename package and app label with apktool/zipalign/apksigner.
 - **Languages** — Russian and English interface, switchable at runtime.
 
 ## Requirements
