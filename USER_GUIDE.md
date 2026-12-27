@@ -6,6 +6,16 @@ This step-by-step guide is intended for regular users. It explains how to connec
 
 See [README](README.md) for a quick overview and download links.
 
+### Quick tour
+
+![Main window](screenshots/en/main.png)
+
+![Telegram downloader](screenshots/en/telegram.png)
+
+![Service window and diagnostics](screenshots/en/service.png)
+
+![Streaming profiles](screenshots/en/profiles.png)
+
 ---
 
 #### 1. Before you start
@@ -30,7 +40,7 @@ For a Wi-Fi connection you also need wireless debugging. You can enable it on th
 
 #### 2. First launch
 
-![Main window](screenshots/en/main.png)
+![Device details window](screenshots/en/device_info.png)
 
 
 1. Run `Quas App Director`.
@@ -45,7 +55,7 @@ For a Wi-Fi connection you also need wireless debugging. You can enable it on th
 - **Device** — files on the headset.
 - **Computer** — files on the computer.
 
-The header has a **Simple / Full** toggle: off means simple mode, on means full mode. Simple mode keeps installation, apps, media, the setup wizard, backups, the screenshot hotkey and basic diagnostics, and hides complex tools, file tabs and advanced settings. On first launch the program asks which mode to use; it can be switched at any time, and features and data do not change. See `MODES.en.md` for the comparison.
+The header has a **Simple / Full** toggle: off means simple mode, on means full mode. Simple mode keeps installation, apps, media, the setup wizard, backups, the screenshot hotkey and basic diagnostics, and hides complex tools, file tabs and advanced settings. On first launch the program asks which mode to use; it can be switched at any time, and features and data do not change.
 
 Next to the toggle, between the Varset label and the switch, are time and free-space icons for the selected headset. The clock is green when the time matches the computer (5-minute tolerance, same as Device and ADB) and red when it differs. Free space is green while less than 90% is used (more than 10% free) and red when 90% or more is used. Hover to see the exact values, or click to open device details.
 
@@ -73,6 +83,9 @@ If the device is shown as "Offline":
 ---
 
 #### 4. Wi-Fi connection
+
+![Wi-Fi connection window](screenshots/en/wifi.png)
+
 
 1. On the headset, enable Wi-Fi and "Wireless debugging". A cable is only needed for the classic port 5555 if wireless debugging has not been enabled yet.
 2. Open the "Wi-Fi" window in the Devices panel.
@@ -456,6 +469,9 @@ The log is at the bottom of the main window.
 
 #### 14. Help
 
+![Help window](screenshots/en/help.png)
+
+
 Open Help with the "?" button at the top of the window.
 
 - There is a search field at the top of the help.
@@ -553,6 +569,9 @@ Click "Backup folder..." again. A standard Windows window with files is opened.
 
 #### 18. Firmware
 
+![Firmware window](screenshots/en/firmware.png)
+
+
 The section opens from the Service window → Firmware and runs in a separate window. It is not available in Lite mode. Flashing works over USB only; Wi-Fi connections are blocked.
 
 ##### Checking for updates
@@ -614,6 +633,11 @@ The Headset, File analysis and Pre-flight checks panels can be copied with their
 
 #### 19. Streaming, profiles and multi-streaming
 
+![Streaming profiles editor](screenshots/en/profiles.png)
+
+![Streaming profile editor](screenshots/en/profile_editor.png)
+
+
 Streaming is in Service → Display and media → Streaming card. Connect a headset, select it in the list and click View or Control. View only shows the screen; Control also passes the mouse and keyboard, and left `Alt` releases the cursor. Video recording saves an MP4 to `Media\VideoShots`, and Stop closes scrcpy gracefully so the file is finalized.
 
 ##### Streaming profiles
@@ -652,6 +676,11 @@ The 400x225 preview is captured from the scrcpy window and refreshes automatical
 - **Meta servers → Locations** - POPs from `dumpsys OculusUpdater` and a bugreport, cached in `Tools\Diagnostics\meta_pops.json`, the `Tools\Diagnostics\oculus_edges.json` snapshot (172 names and 96 locations) and DNS/TCP checks with Scan names. In the Excluded list a separate Check excluded button checks only the excluded nodes.
 
 #### 21. Telegram
+
+![Telegram settings and API key guide](screenshots/en/telegram_settings.png)
+
+![Telegram channels window](screenshots/en/telegram_channels.png)
+
 
 ![Telegram downloader window](screenshots/en/telegram.png)
 
