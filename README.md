@@ -217,7 +217,7 @@ The **Service** window opens from the header (or `Ctrl+Shift+S`) and contains se
 - **Component monitoring:** live temperature, fan, charge, voltage, current and other values with interval, pause, refresh and CSV export.
 - **Cameras:** physical and logical camera checks, calibration, CSI errors, active clients, live frame test and report.
 - **Controllers:** controller passport, 6DoF statistics, packet loss, recovery time, synthetic steps and summary report.
-- **Meta servers and locations:** 36 Meta servers with purpose grouping, availability checks, deep TLS checks, TCP/NTP port checks; headset POPs from `dumpsys OculusUpdater` and bugreport, cached in `Tools\Diagnostics\meta_pops.json`; name snapshot `oculus_edges.json` with DNS/TCP scanning, exclusions, adding custom nodes and checking excluded nodes.
+- **Meta servers and locations:** 36 Meta servers with purpose grouping, availability checks from the headset or directly from the PC (TCP 443 with ICMP fallback), deep TLS checks and TCP/NTP port checks from either network; PC checks work even without a connected headset; headset POPs from `dumpsys OculusUpdater` and bugreport, cached in `Tools\Diagnostics\meta_pops.json`; name snapshot `oculus_edges.json` with DNS/TCP scanning, exclusions, adding custom nodes and checking excluded nodes.
 - **Display and media** tools duplicate quick access to screenshots, media library, media viewer and streaming.
 - **Other:** open `settings.ini`, `actions.log`, `service.log`, create desktop shortcut, About.
 

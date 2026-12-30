@@ -672,7 +672,9 @@ The 400x225 preview is captured from the scrcpy window and refreshes automatical
 - **Service → Diagnostics → Component monitoring** - temperature, fan, charge, voltage, current and other values in real time; interval, pause, refresh and CSV export.
 - **Service → Diagnostics → Cameras** - checks physical and logical cameras, calibration, CSI errors and active clients, with a live frame test and report.
 - **Service → Diagnostics → Controllers** - controller passport, 6DoF statistics, loss and recovery, synthetic steps and a summary report.
-- **Service → Diagnostics → Meta servers** - 36 servers, purpose, task grouping, availability checks, deep TLS check and TCP/NTP ports.
+- **Service → Diagnostics → Meta servers** - 36 servers, purpose, task grouping, availability checks, deep TLS check and TCP/NTP ports. The **Check from: Headset / PC** switch selects whether checks run through the headset or directly from the computer; PC checks work even without a connected headset, and the report includes the selected source.
+
+![Meta servers check from the PC](screenshots/en/meta_pc.png)
 - **Meta servers → Locations** - POPs from `dumpsys OculusUpdater` and a bugreport, cached in `Tools\Diagnostics\meta_pops.json`, the `Tools\Diagnostics\oculus_edges.json` snapshot (172 names and 96 locations) and DNS/TCP checks with Scan names. In the Excluded list a separate Check excluded button checks only the excluded nodes.
 
 #### 21. Telegram
